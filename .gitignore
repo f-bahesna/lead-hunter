@@ -1,0 +1,26 @@
+# Binary
+lead-hunter
+
+# Output files (keep example)
+output/*.csv
+!output/example-leads-surabaya.csv
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
